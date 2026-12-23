@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="zh-CN" data-public-demo>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>安康纪 2.0 · 四年报告演示</title>
+  <link rel="stylesheet" href="./app.css">
+  <script defer src="./examples.js"></script>
+  <script defer src="./public.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;overflow:hidden">
+  <symbol id="art-family" viewBox="0 0 240 156">
+    <path d="M37 134C-1 75 54 17 111 27c54-21 118 16 104 73-3 15-11 27-22 34Z" fill="#cae7d5"/>
+    <g fill="#65ae91">
+      <path d="M23 130Q6 123 5 103q23 3 28 26M30 116Q8 96 24 78q18 17 6 38"/>
+      <path d="M207 126q4-32 25-32-3 22-25 32M208 126q19-16 29-8-7 12-29 8"/>
+    </g>
+    <ellipse cx="118" cy="141" rx="104" ry="7" fill="#aed4bf"/>
+    <g stroke="#174d46" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.3">
+      <path fill="#469c81" d="M30 138c0-42 14-58 45-62 29-2 53 24 56 62Z"/>
+      <path fill="#fff7df" d="m75 83 21 51 9-51Z"/>
+      <path fill="#ffd5aa" d="m77 73-1 12q14 15 26 1L96 71Z"/>
+      <path stroke="#addec6" d="m67 87 5 13 7 1-3 6 17 25m15-42-3 14" fill="none"/>
+      <g transform="rotate(10 86 55)">
+        <circle cx="52" cy="27" r="16" fill="#efefe5"/>
+        <path d="M41 25q3-10 12-9" fill="none" stroke="#fff"/>
+        <path fill="#c7d9d4" d="M53 53c-6-27 12-44 35-44 26 0 41 18 37 41l-6 14-59 4Z"/>
+        <path fill="#ffd5aa" d="M62 50c1-21 10-28 29-28 21 0 31 12 30 33l-2 13c-3 16-22 24-37 18q-13-4-17-17c-15 2-17-22-3-19Z"/>
+        <path fill="#f8f6e9" d="M60 52q4 3 7 2c1-12 9-19 18-21q12-2 18-12 6 13 22 17-5-25-30-29C68 4 46 20 53 49"/>
+        <path d="M63 37q4-15 24-19" fill="none" stroke="#bdcfcb" stroke-width="3"/>
+        <circle cx="60" cy="68" r="3" fill="#fff5c3" stroke-width="1.5"/>
+        <path d="M60 57q3 0 4 4m15-16 6-1m23 0 5 1" fill="none" stroke-width="2"/>
+        <g fill="#f39979" stroke="none"><ellipse cx="75" cy="66" rx="6" ry="3.3"/><ellipse cx="115" cy="67" rx="5" ry="3"/></g>
+        <g fill="none"><circle cx="84" cy="56" r="11"/><circle cx="111" cy="56" r="10.5"/><path d="m64 52 9 2m22 1q3-2 5 0M97 59l2 5-3 1m-5 7q6 5 12-1"/></g>
+        <path d="M86 56v3m24-3v3" stroke-width="3.5"/>
+      </g>
+      <path fill="#ffb074" d="M127 139c-2-29 13-43 38-43 26-1 46 9 48 43Z"/>
+      <path fill="#ffe5bd" d="M149 99q2 13 16 12t15-13"/>
+      <g transform="rotate(-10 163 73)">
+        <path fill="#244f46" d="M132 78c-9-18 2-34 11-35q6-10 18-8l-1-8q8 1 11 8c14-1 29 9 30 28q2 17-10 26Z"/>
+        <path fill="#ffcca0" d="M134 61c-4 9-5 23 0 31 9 17 43 18 52-2 14 2 17-18 4-17l-3 2-3-9q-10 0-19-11l1 10q-12-5-16-11-6 7-16 7Z"/>
+        <path d="M192 80q-3 0-4 4m-20 4q-5 6-12 1m4-10-2 4 2 1" fill="none" stroke-width="2"/>
+        <path d="M145 75v3m25-3v3" stroke-width="3.6"/>
+        <g fill="#f89776" stroke="none"><ellipse cx="139" cy="84" rx="5" ry="3"/><ellipse cx="175" cy="84" rx="6" ry="3"/></g>
+        <path d="M175 42q10 1 14 9" stroke="#458670" stroke-width="3" fill="none"/>
+      </g>
+      <path fill="#297563" d="m60 108 53 6q6 4 13 0l55-5-13 34-41 2q-6 6-14 0l-42-2Z"/>
+      <path fill="#fffdf3" d="M120 144q-7-7-47-6l-12-33q35-2 59 12 24-14 60-12l-13 33q-35-1-47 6Z"/>
+      <path d="M120 118v23"/>
+      <path d="m80 115 18 3m-14 5 23 4m-20 3 19 3m30-13 22-5m-23 12 18-4m-18 10 16-3" stroke="#82b8a2" stroke-width="3"/>
+      <path fill="#ff9e74" d="M74 113h5m-2.5-2.5v5" stroke="#ec865c"/>
+      <path d="M54 111q1 11 9 12m-5 17H41m149-25-7 7m3 17h17" fill="none"/>
+      <path fill="#ffd5aa" d="M55 126q0-5 10-7l10-4q6 0 3 5l-6 4q8-1 7 4 3 3-1 6c-4 10-22 6-23-8Z"/>
+      <path fill="#ffcca0" d="M189 127q0-5-9-7l-9-4q-6 0-3 5l4 4q-7-2-7 3-3 3 1 6 3 7 16 5 6-2 7-12Z"/>
+      <path d="m78 128-6 2m5 4-4 1m92-7 6 2m-5 4 4 1" stroke-width="1.6"/>
+    </g>
+    <path fill="#f4855d" d="M138 36c-6-7-15-14-10-20 4-4 9-2 11 3 4-6 11-5 12 0 2 6-7 13-13 17Z"/>
+    <path d="M21 45v13m-6-6h12m181-25v15m-7-7h14" fill="none" stroke="#e99a5c" stroke-width="3.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="art-pair" viewBox="0 0 88 78">
+    <circle cx="44" cy="39" r="34" fill="#dfefe4"/>
+    <g stroke="#17584b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="rotate(-12 33 35)">
+        <rect x="14" y="12" width="40" height="51" rx="5" fill="#8fcdb0"/>
+        <path d="M22 23h18M22 32h14m-14 9h15m-15 9h10" stroke="#356d60"/>
+      </g>
+      <g transform="rotate(9 54 42)">
+        <path fill="#fffdf5" d="M39 16h22l12 12v35a5 5 0 0 1-5 5H39a5 5 0 0 1-5-5V21a5 5 0 0 1 5-5Z"/>
+        <path fill="#ffcba1" d="M61 16v9q0 3 3 3h9Z"/>
+        <path d="M42 26h8m-8 9h22m-22 8h15m-15 8h8"/>
+      </g>
+      <circle cx="67" cy="57" r="12" fill="#ffb27b"/>
+      <path d="m61 57 4 4 8-9"/>
+    </g>
+  </symbol>
+  <symbol id="art-lens" viewBox="0 0 88 78">
+    <circle cx="44" cy="39" r="34" fill="#ffebd4"/>
+    <g stroke="#17584b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-9 35 38)">
+        <rect x="13" y="11" width="43" height="54" rx="5" fill="#fffdf5"/>
+        <path d="M21 22h13m-13 8h26m-26 8h26m-26 8h15m-15 8h11"/>
+      </g>
+      <path fill="#ffaf7a" d="m58 49 6-6 15 15q4 4 0 8-3 3-8-1Z"/>
+      <circle cx="50" cy="36" r="20" fill="#8cc7ac"/>
+      <circle cx="50" cy="36" r="15" fill="#fffdf5" stroke-width="1.7"/>
+      <path d="M41 30h14m-14 6h17m-17 6h11" stroke="#83a899"/>
+      <path d="M41 36h17" stroke="#ee9162" stroke-width="5"/>
+    </g>
+  </symbol>
+  <symbol id="art-scan" viewBox="0 0 88 78">
+    <circle cx="44" cy="39" r="34" fill="#d9efe1"/>
+    <g stroke="#17584b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(8 44 39)">
+        <rect x="24" y="14" width="40" height="51" rx="4" fill="#fffdf5"/>
+        <rect x="30" y="21" width="28" height="19" rx="2" fill="#ffdfb6" stroke-width="2"/>
+        <circle cx="38" cy="27" r="3" stroke="none" fill="#f89a6a"/>
+        <path d="m30 37 8-6 6 4 6-8 8 9v4H30Z" fill="#87c7ad" stroke-width="2"/>
+        <path d="M31 49h26m-26 8h14"/>
+      </g>
+      <path d="M13 25V14q0-4 4-4h10m34 0h10q4 0 4 4v11m0 29v10q0 4-4 4H61m-34 0H17q-4 0-4-4V54" fill="none" stroke-width="3.6"/>
+      <path d="M10 44h68" stroke="#f08c59" stroke-width="4"/>
+    </g>
+  </symbol>
+  <symbol id="art-upload" viewBox="0 0 88 78">
+    <circle cx="44" cy="39" r="34" fill="#fee7ca"/>
+    <g stroke="#17584b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M12 57V24Q12 20 16 20H33L40 27H71V60H16Z" fill="#83c2a8"/>
+      <rect x="26" y="12" width="36" height="41" rx="3" fill="#fffdf5" transform="rotate(8 44 32)"/>
+      <path d="M22 35H76L69 61H14Z" fill="#b9e2ca"/>
+      <circle cx="57" cy="50" r="17" fill="#fffdf5"/>
+      <path d="M57 42V58M49 50H65" stroke-width="4"/>
+    </g>
+  </symbol>
+  <symbol id="g-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+  <symbol id="g-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+  <symbol id="g-records" viewBox="0 0 24 24"><path d="M4 3v18h17M9 15V9m5 6V5m5 10v-4" stroke-width="2.4"/></symbol>
+  <symbol id="g-list" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="3"/><path d="M8 2v4m8-4v4M8 11h8m-8 5h5"/></symbol>
+  <symbol id="g-add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="g-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="g-clue" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4m-2-5v-5m-2-2 2 2 2-2"/></symbol>
+  <symbol id="g-home" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 9v12h5v-6h4v6h5V9"/></symbol>
+  <symbol id="g-task" viewBox="0 0 24 24"><path d="M6 4h13v17H6zM4 8h4m-4 5h4m-4 5h4M11 12l2 2 4-5"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="g-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></symbol>
+  <symbol id="g-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="g-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></symbol>
+  <symbol id="g-stack" viewBox="0 0 24 24"><path d="M3 7h17v13H3zM4 7V4h6l2 3m-3 5h5"/></symbol>
+  <symbol id="g-type" viewBox="0 0 24 24"><path d="M3 18 9 4l6 14m-10-5h8m4 0 2.5-6 2.5 6m-4-2h3"/></symbol>
+  <symbol id="g-open" viewBox="0 0 24 24"><path d="M3 5q6-2 9 1 3-3 9-1v14q-5-2-9 1-4-3-9-1zM12 6v14"/></symbol>
+</svg>
+
+  <header class="mast">
+    <div class="frame bar">
+      <div class="brand">
+        <svg width="40" height="40" aria-hidden="true" viewBox="0 0 40 40">
+          <rect width="40" height="40" rx="12" fill="#11584b"/>
+          <path d="M8 13q6-4 12 1 6-5 12-1v15q-6-4-12 0-6-4-12 0ZM20 14v14" fill="none" stroke="#fefaf0" stroke-linejoin="round" stroke-width="1.9"/>
+          <circle cx="30" cy="10" r="4.3" fill="#ffb28e"/>
+        </svg>
+        <strong>安康纪</strong>
+        <span class="version">家庭健康助手</span>
+      </div>
+      <span id="space" class="local-pill">公网演示</span>
+      <button id="larger" aria-pressed="false"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-type"/></svg><span>大字模式</span></button>
+      <button id="shelf" class="secondary" disabled>我的档案</button>
+      <div class="model-indicator">
+        <button id="modelChip" class="chip" aria-expanded="false" aria-controls="modelPanel">
+          <i class="presence"></i><span id="modelState">连接中</span><span class="chev">⌄</span>
+        </button>
+        <div id="modelPanel" class="popover" hidden>
+          <strong id="modelName">模型状态</strong>
+          <p id="modelInfo"></p>
+          <button id="retry" class="link">重新检查</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="frame">
+
+    <div id="notice" role="status" hidden></div>
+    <div id="storageWarning" class="alert" role="alert" hidden></div>
+
+    <section id="welcome" aria-labelledby="welcomeTitle">
+      <div class="greeting">
+        <svg class="family" aria-hidden="true" viewBox="0 0 240 156"><use href="#art-family"/></svg>
+        <div>
+          <h1 id="welcomeTitle" tabindex="-1">我们一起看报告</h1>
+          <p id="stepHint" role="status">点一个项目，看看两次记录。</p>
+        </div>
+        <a href="#tasks" class="skip-to-tasks">去选报告 ↓</a>
+        <nav class="step-nav" aria-label="首页练习指引">
+          <button data-jump="topics"><span>1</span>选项目</button>
+          <button data-jump="sampleLines"><span>2</span>看原文</button>
+          <button data-jump="askDoctor"><span>3</span>记问题</button>
+        </nav>
+      </div>
+      <div class="home-grid">
+        <section id="practice" class="practice" aria-labelledby="practiceTitle">
+          <div class="practice-header">
+            <h2 id="practiceTitle">两次检查，哪里不同？</h2>
+            <span class="sample-tag">虚构示例</span>
+          </div>
+          <div id="topics" role="group" aria-label="点选一项，对照两份报告"></div>
+          <div id="lessonStatus" role="status">正在从两份示例原件读取项目…</div>
+          <div id="teaching" hidden aria-live="polite" aria-atomic="true">
+            <div class="sample-lines" id="sampleLines" tabindex="-1"></div>
+            <div id="lesson"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-clue"/></svg><div><b id="why"></b> <span id="explain"></span></div>
+              <button id="listen" aria-pressed="false" hidden><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-volume"/></svg><span>听讲解</span></button>
+            </div>
+            <div id="askDoctor" tabindex="-1"><span>可以问医生</span><strong id="suggested"></strong></div>
+          </div>
+          <div class="practice-actions" hidden>
+            <button id="remember" class="primary" aria-pressed="false"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-bookmark"/></svg><span>记到小纸条</span></button>
+            <button id="nextTopic">换一项看看 <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-arrow"/></svg></button>
+          </div>
+          <div id="feedback" role="status" aria-live="polite"></div>
+        </section>
+
+        <aside class="task-board" id="tasks" aria-labelledby="tasksTitle">
+          <h2 id="tasksTitle">接下来想做什么？</h2>
+
+          <button type="button" data-sample="years" class="task-tile">
+            <svg class="mini-art" aria-hidden="true" viewBox="0 0 88 78" stroke="#1b5b4e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 13h56v54H12z" fill="#b9ddc9" transform="rotate(-10 40 40)"/>
+              <rect x="17" y="12" width="56" height="52" rx="8" fill="#fffdf3"/>
+              <path d="M17 25h56M30 7v11M59 7v11M26 54l12-12 11 5 14-14" fill="none"/>
+              <g fill="#fcb484"><circle cx="26" cy="54" r="3"/><circle cx="38" cy="42" r="3"/><circle cx="49" cy="47" r="3"/><circle cx="63" cy="33" r="4"/></g>
+              <path d="m76 6 1 7 6 2-6 2-2 7-2-7-6-2 6-2z" stroke="none" fill="#ee9558"/>
+            </svg>
+            <span><b>看看四年的变化</b><small>4 份虚构报告 · 整理复诊问题</small></span><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-arrow"/></svg>
+          </button>
+          <button type="button" data-sample="pair" class="task-tile">
+            <svg class="mini-art" aria-hidden="true" viewBox="0 0 88 78"><use href="#art-pair"/></svg>
+            <span><b>开始双报告演示</b><small>逐项核对，给家人一份交接单</small></span><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-arrow"/></svg>
+          </button>
+
+
+          <button id="resume" hidden><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-clock"/></svg>回读上轮演示</button>
+          <p class="footnote"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-lock"/></svg><span id="localHint">只展示虚构报告，不接收个人文件。</span></p>
+        </aside>
+      </div>
+      <section id="notes" class="notes" hidden aria-labelledby="notesHeading">
+        <div class="note-top">
+          <h2 id="notesHeading"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-task"/></svg>复诊小纸条 · 示例 <span id="notesCount"></span></h2>
+          <div class="note-buttons"><button id="undoNote" hidden>撤销移除</button><button id="copyNote" hidden>复制问题</button></div>
+        </div>
+        <p id="noNotes">点上面的「记到小纸条」，就能把想问的问题放在这里。</p>
+        <ul id="notesList" aria-label="记下的复诊问题"></ul>
+        <p id="noteStatus" role="status"></p>
+        <p id="noteLife">示例纸条只留在这个标签页，关闭后清空。</p>
+      </section>
+
+    </section>
+
+    <section id="desk" hidden aria-label="报告核验">
+      <div class="workspace-intro">
+        <div class="guide-flow"><button id="home" class="link"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-home"/></svg>回到首页</button><span id="stepCount"></span><h1 id="stageTitle" tabindex="-1"></h1><p id="stageText"></p></div>
+        <button id="guideAction" class="primary"></button>
+
+      </div>
+      <div class="docbar">
+        <nav id="documents" aria-label="已导入的报告"></nav>
+        <div class="actions">
+          <span id="saved" class="local-pill"></span>
+          <button class="secondary" id="readBack">从档案回读</button>
+          <button data-upload class="secondary" id="more">＋ 导入报告</button>
+          <button class="link danger" id="remove">删除此档案</button>
+        </div>
+      </div>
+
+      <section id="metrics" aria-labelledby="metricTitle" hidden>
+        <div class="metric-head">
+          <h2 id="metricTitle"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-records"/></svg>按指标看记录</h2>
+          <span id="metricCount"></span>
+          <div class="pick-metric">
+            <label for="metricPicker">选择指标</label>
+            <select id="metricPicker" aria-label="选择指标"></select>
+            <button type="button" id="nextMetric" aria-label="查看下一项指标">下一项 <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-arrow"/></svg></button>
+          </div>
+        </div>
+        <div id="findings" aria-label="本机发现的变化与缺口" hidden></div>
+        <div id="metricContent">
+          <div class="history-column">
+            <div id="trendPanel" hidden>
+              <div class="history-heading"><b id="trendName"></b><span id="trendPeriod"></span></div>
+              <div class="chart-scroll"><div id="trendChart" role="group" aria-label="按日期查看原件"></div></div>
+              <div class="history-footer"><span id="trendCaption"></span><button type="button" class="link" id="toggleEvidence" aria-controls="metricEvidence" aria-expanded="false">展开原文</button></div>
+            </div>
+            <div id="metricEvidence" class="sample-lines"></div>
+          </div>
+          <div class="interpret">
+            <div id="metricSummary" role="status"></div>
+            <div id="metricQuestion"></div>
+            <button id="metricAsk" type="button"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-open"/></svg> 查看这项分析</button>
+          </div>
+        </div>
+        <p id="metricNotice" role="status" hidden></p>
+        <div class="metric-foot">
+          <span id="metricHelp"></span>
+          <button type="button" id="editMeta" class="link">核对本份报告信息</button>
+        </div>
+      </section>
+
+      <section class="assistant" aria-label="本地助手">
+        <form id="askForm">
+          <div class="assistant-head"><div><strong id="askLabel">问问安康纪</strong><p id="askHelp">可以直接点问题，也可以打字问我。</p></div><span id="assistantMode" class="local-pill">本机准备中</span></div>
+          <div class="askbar">
+            <input id="question" type="text" aria-label="询问已导入的报告" placeholder="例如，帮我准备复诊交接" autocomplete="off" maxlength="400" required>
+            <button class="primary" type="submit">提问 <span aria-hidden="true">↑</span></button>
+          </div>
+          <div class="suggestions">
+            <button type="button" data-ask="核验完整性">核验完整性</button>
+            <button type="button" id="locateExample" data-ask="B04 原文在哪">B04 原文在哪</button>
+            <button type="button" id="compare" data-ask="对比两次报告">对比两次报告</button>
+            <button type="button" id="agenda" data-ask="这次复诊该问什么？" hidden>复诊该问什么</button>
+            <button type="button" id="handover" data-ask="幫我準備覆診交接">生成繁体交接单</button>
+            <button type="button" id="cloud">预览云端统计</button>
+          </div>
+        </form>
+        <div id="reply" hidden aria-live="polite" tabindex="-1"></div>
+        <div id="cloudReply" hidden aria-live="polite"></div>
+      </section>
+
+      <div class="split">
+        <section class="panel source" id="source" aria-label="报告原件">
+          <div class="panel-title">
+            <div class="line"><h2>报告原件</h2><span class="tag" id="method"></span></div>
+            <div class="actions">
+              <button id="zoom" aria-pressed="false" class="link">放大原件</button>
+              <button id="reread" class="secondary">重新识别</button>
+            </div>
+          </div>
+          <div class="paper" id="paper" tabindex="0" aria-label="原页预览，可滚动">
+            <div id="sheet" class="sheet">
+              <img id="image" alt="当前报告原页" draggable="false">
+              <div id="boxes"></div>
+            </div>
+          </div>
+          <div class="folio">
+            <button class="icon" id="prev" aria-label="上一页">‹</button>
+            <span id="counter"></span>
+            <button class="icon" id="next" aria-label="下一页">›</button>
+            <button class="link" id="switchView">查看文字行</button>
+          </div>
+          <button id="returnRow" hidden></button>
+          <div id="reading" class="strip"></div>
+          <details id="ocrResult" hidden><summary>OCR 复读文字</summary><ol></ol></details>
+        </section>
+
+        <section class="panel results" id="checks" tabindex="-1" aria-label="核验清单">
+          <div class="panel-title">
+            <div class="line"><h2>逐行核验</h2><span id="count" class="muted"></span></div>
+            <div class="actions">
+              <button id="append" class="link">手动补行</button>
+              <button class="primary" id="confirm">确认整表</button>
+            </div>
+          </div>
+          <div id="overview">
+            <div id="filters" class="filters" aria-label="按核验状态筛选"></div>
+            <div id="warnings" role="status"></div>
+            <div id="list"></div>
+            <div class="rationale" id="nextStep"></div>
+          </div>
+          <form id="editor" hidden>
+            <h3 id="editLabel"></h3>
+            <div class="fields">
+              <label>原件页码<select name="page"></select></label>
+              <label>来源行<select name="line"></select></label>
+              <div class="full" id="raw"></div>
+              <label>编号<input name="code" placeholder="没有编号可留空" maxlength="40"></label>
+              <label>时点<input name="time" placeholder="日期或随访时点" maxlength="80"></label>
+              <label class="full">项目名称<input name="item" maxlength="100" required></label>
+              <fieldset class="full"><legend>原件记录</legend>
+                <label><input name="status" type="radio" value="verified" checked>有读数</label>
+                <label><input name="status" type="radio" value="missing">原表明确未列</label>
+              </fieldset>
+              <label>原值<input name="value" type="text" inputmode="decimal" placeholder="保留符号和末尾的零" maxlength="60" required></label>
+              <label>单位<input name="unit" placeholder="按原件填写" maxlength="40" required></label>
+            </div>
+            <p class="note" id="editNote"></p>
+            <label class="consent"><input type="checkbox" name="checked" required>我已对照原件，确认本行无误。</label>
+            <div id="formError" class="alert" role="alert" hidden></div>
+            <div class="actions">
+              <button type="submit" class="primary">确认本行</button>
+              <button type="button" class="secondary" id="cancel">返回清单</button>
+              <button type="button" class="link mobile" id="look">对照原页</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <footer><span>仅用于整理和核对报告，诊疗决定请咨询医生。</span><span><span id="footerStorage">正在检查本机存储</span></span></footer>
+  </main>
+
+  <dialog id="metaDialog" aria-labelledby="metaTitle">
+    <h2 id="metaTitle">核对本份报告信息</h2>
+    <p id="metaIntro"></p>
+    <div class="meta-layout">
+      <div>
+        <div class="meta-paper" tabindex="0" aria-label="当前原件，滚动查看"><img id="metaImage" alt="正在核对的报告原件"></div>
+        <div class="meta-pages"><button id="metaPrev">上一页</button><span id="metaPage"></span><button id="metaNext">下一页</button></div>
+      </div>
+      <form id="metaForm">
+        <p>只填写原件上能确认的信息。没写的请留空，不能为了对比填成一样。</p>
+        <label>成员标识<input name="member" autocomplete="off" maxlength="160"></label>
+        <label>检验日期<input name="date" autocomplete="off" maxlength="32" placeholder="年-月-日"></label>
+        <label>检验机构<input name="org" autocomplete="off" maxlength="160"></label>
+        <label>采样条件<input name="condition" autocomplete="off" maxlength="160"></label>
+        <label>参考范围版本<input name="reference" autocomplete="off" maxlength="160"></label>
+        <label class="consent"><input name="checked" type="checkbox" required>我已核对原件。保存后要重新确认整表。</label>
+        <div id="metaError" class="alert" role="alert" hidden></div>
+        <div class="actions"><button type="button" id="metaCancel">返回报告</button><button type="submit" class="primary" id="metaSave">保存核对结果</button></div>
+      </form>
+    </div>
+  </dialog>
+  <dialog id="library" aria-labelledby="libraryTitle">
+    <h2 id="libraryTitle">从本机档案回读</h2>
+    <p>选择同一成员的 1 至 12 份报告。回读时会校验原件。</p>
+    <div class="shelf-count"><span id="archiveCount" role="status"></span><button class="link" type="button" id="clearSelection">清空选择</button></div>
+    <div id="archiveList"></div><p role="alert" id="archiveError"></p>
+    <div class="actions"><button id="closeShelf">取消</button><button id="openSelected" class="primary" disabled>打开所选报告</button></div>
+  </dialog>
+  <dialog id="cloudDialog" aria-labelledby="cloudTitle">
+    <h2 id="cloudTitle">给下位陪诊人写两句提醒</h2>
+    <p id="destination"></p>
+    <p id="signalPreview" hidden></p>
+    <div id="packets"></div>
+    <details><summary>查看实际提取的统计字段</summary><pre id="payload"></pre></details>
+    <p id="policy"></p>
+    <div class="actions"><button id="cancelCloud" autofocus>留在本机</button><button id="sendCloud" class="primary">同意发送一次</button></div>
+  </dialog>
+  <dialog id="decision" aria-labelledby="decisionTitle" aria-describedby="decisionText">
+    <h2 id="decisionTitle"></h2>
+    <p id="decisionText"></p>
+    <div class="actions">
+      <button id="stay" class="secondary" autofocus>取消</button>
+      <button id="go" class="primary">继续</button>
+    </div>
+  </dialog>
+  <div id="drop" hidden>松开后导入报告</div>
+</body>
+</html>
